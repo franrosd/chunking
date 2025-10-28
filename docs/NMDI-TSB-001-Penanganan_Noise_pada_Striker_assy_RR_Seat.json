@@ -1,0 +1,56 @@
+{
+  "document_id": "NMDI-TSB-001",
+  "file_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat.pdf",
+  "title": "Penanganan Noise pada Striker assy RR Seat",
+  "date": "11/04/2012",
+  "document_type": "Bulletin/Report",
+  "summary": "Report on fixing a knocking noise on the Striker assy RR Seat",
+  "Extra_Information": {
+     	"Model": "Juke(F15)",
+	"Engine": "HR15DE",
+	"Reference": "Field Quality Improvement Section"
+   },
+  "chunks": [
+    {
+      "chunk_id": "TSB-001-1",
+      "content": "**Tujuan** : TSB ini berisi penanganan di Bengkel untuk masalah Noise pada Striker assy RR Seat. **Gejala / Keluhan** : Ditemukannya suara tidak normal / Noise yang muncul di area Striker assy RR Seat akibat pergesekan antara material logam Striker assy RR Seat dan Lock assy RR Seat. **Penyebab** : Terjadinya gesekan/touching antara Striker assy RR Seat dan Lock assy RR Seat sehingga menimbulkan Noise.",
+      "picture_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat_PIC-01.png"
+    },
+    {
+      "chunk_id": "TSB-001-2",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut : **1.** Lakukan Test drive bersama dengan Customer. Identifikasi kondisi jalan yang dapat memunculkan problem Noise. Apakah muncul Noise? **Ya** : Lanjutkan langkah 2. **Tidak** : Selesai."
+    },
+    {
+      "chunk_id": "TSB-001-3",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut (Lanjutan) : **2.** Identifikasi lokasi sumber Noise dengan melipat sandaran kursi belakang ( RR Seat ) ke lantai dan Kembali lakukan Test drive melewati jalan yang sama. Apakah muncul Noise? **Ya** : Cari Lokasi sumber Noise dan lakukan penanganan. **Tidak** : Lanjutkan langkah 3.",
+      "picture_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat_PIC-02.png"
+    },
+    {
+      "chunk_id": "TSB-001-4",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut (Lanjutan) : **3.** Cek kesejajaran posisi Striker assy RR Seat dan Lock assy RR Seat dengan cara menggerakkan / melipat sandaran kursi belakang (Seat RR) dengan pelan dan berulang.",
+      "picture_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat_PIC-03.png"
+    },
+    {      
+      "chunk_id": "TSB-001-5",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut (lanjutan) : **4.** Setelah diketahui lokasi sumber Noise berasal dari Striker assy RR Seat, maka lakukan prosedur adjustmen / stel posisi Striker assy RR Seat dengan cara hammering / mengetok Striker assy RR Seat kearah Back Door agar posisi Striker assy RR Seat sejajar dengan Lock assy RR Seat. Pengetokan disesuaikan hasil pengecekan kesejajaran posisi Striker assy RR Seat.",
+      "picture_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat_PIC-04.png"
+    },
+    {
+      "chunk_id": "TSB-001-6",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut (Lanjutan) : **5.** Kembalikan Seat RR ke posisi semula dan lakukan Test drive melewati jalan yang sama untuk mengetahui hasil penanganan. Apakah muncul Noise? **Ya** : Lakukan langkah 6. **Tidak** : Selesai."
+    },
+    {
+      "chunk_id": "TSB-001-7",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut (Lanjutan) : **6.** Lakukan penggantian Lock assy RR Seat dan Striker assy RR Seat menggunakan part countermeasure."
+    },
+    {
+      "chunk_id": "TSB-001-8",
+      "content": "**Penanganan** : Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut (Lanjutan) : **7.** Lakukan Test drive melewati jalan yang sama untuk mengetahui hasil penggantian part countermeasure. Apakah muncul Noise? **Ya** : Cari Lokasi sumber Noise dan lakukan penanganan. **Tidak** : Selesai."
+    },
+    {
+      "chunk_id": "TSB-001-9",
+      "content": "**Informasi Part Countermeasure**",
+      "picture_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat_PIC-05.png"
+    }
+  ]
+}

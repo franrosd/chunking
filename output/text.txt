@@ -1,0 +1,328 @@
+Technical
+Technical
+Technical
+Technical   
+   
+   
+   Service
+Service
+Service
+Service                    
+                   
+                   
+                    
+Bulletin
+Bulletin
+Bulletin
+Bulletin      PT. NISSAN MOTOR INDONESIA 
+  
+ 
+1 dari 
+ dari 
+ dari 
+ dari 4 
+ 
+ 
+                                                                                                                                               
+                                                                                                                                               
+                                                                                                                                               
+                                                                                                                                                    
+     
+     
+                
+           
+           
+               
+    
+    
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                              Exterior & Interior
+  Exterior & Interior
+  Exterior & Interior
+  Exterior & Interior 
+Model
+Model
+Model
+Model  
+: : : : JUKE
+JUKE
+JUKE
+JUKE ( ( ( (F1
+F1
+F1
+F15)  
+ 
+ 
+ 
+ 
+ 
+Engine
+Engine
+Engine
+Engine 
+: : : : HR
+HR
+HR
+HR15DE
+15DE
+15DE
+15DE 
+Referensi
+Referensi
+Referensi
+Referensi 
+: : : : Field Quality Improvement Section
+Field Quality Improvement Section
+Field Quality Improvement Section
+Field Quality Improvement Section 
+Halaman
+Halaman
+Halaman
+Halaman 
+: 4 lembar
+lembar
+lembar
+lembar 
+ 
+ 
+ 
+    
+    
+    
+     
+       
+       
+       
+        Tanggal issue : 11 April 2012 
+Sirkulasi
+Sirkulasi
+Sirkulasi
+Sirkulasi 
+: 
+W/S Head
+W/S Head
+W/S Head
+W/S Head 
+SA
+SA
+SA
+SA 
+NTA
+NTA
+NTA
+NTA 
+Foreman
+Foreman
+Foreman
+Foreman 
+Teknisi
+Teknisi
+Teknisi
+Teknisi 
+Partman
+Partman
+Partman
+Partman 
+Ya
+Ya
+Ya
+Ya 
+Ya
+Ya
+Ya
+Ya 
+Ya
+Ya
+Ya
+Ya 
+Ya
+Ya
+Ya
+Ya 
+Ya
+Ya
+Ya
+Ya 
+Ya
+Ya
+Ya
+Ya 
+ 
+Perihal  : Penanganan Noise pada Striker assy RR Seat 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EI 035 
+Issued 1 
+CONFIDENTIAL 
+ 
+ 
+2 dari 
+ dari 
+ dari 
+ dari 4 
+Tujuan
+Tujuan
+Tujuan
+Tujuan  :  
+TSB ini berisi penanganan di Bengkel untuk masalah Noise pada Striker assy RR Seat. 
+ 
+ 
+ 
+Gejala / Keluhan
+Gejala / Keluhan
+Gejala / Keluhan
+Gejala / Keluhan        :  
+Ditemukannya suara tidak normal / Noise yang muncul di area Striker assy RR Seat akibat pergesekan 
+antara material logam Striker assy RR Seat dan Lock assy RR Seat. 
+ 
+ 
+ 
+Penyebab  
+Penyebab  
+Penyebab  
+Penyebab  :  
+Terjadinya gesekan/touching antara Striker assy RR Seat dan Lock assy RR Seat sehingga menimbulkan 
+Noise. 
+ 
+ 
+Gambar 1. Munculnya Masalah 
+ 
+ 
+Penanganan  
+Penanganan  
+Penanganan  
+Penanganan  :  
+Untuk penanganan masalah ini sesuai dengan langkah-langkah sebagai berikut : 
+1. Lakukan Test drive bersama dengan Customer. Identifikasi kondisi jalan yang dapat  
+    memunculkan problem Noise. Apakah muncul Noise ? 
+    Ya  
+: Lanjutkan langkah 2. 
+    Tidak 
+: Selesai 
+ 
+2. Identifikasi lokasi sumber Noise dengan melipat sandaran kursi belakang ( RR Seat ) ke lantai dan  
+    Kembali lakukan Test drive melewati jalan yang sama. Apakah muncul Noise ? 
+    Ya  
+: Cari Lokasi sumber Noise dan lakukan penanganan. 
+    Tidak 
+: Lanjutkan langkah 3. 
+ 
+ 
+      Gambar 2. Melipat sandaran RR Seat  
+ 
+3.  Cek kesejajaran posisi Striker assy RR Seat dan Lock assy RR Seat dengan cara  
+     menggerakkan / melipat sandaran kursi belakang (Seat RR) dengan pelan dan berulang. 
+ 
+ 
+ 
+3 dari 
+ dari 
+ dari 
+ dari 4 
+ 
+Gambar 3.menggerakkan RR Seat dengan pelan dan berulang untuk cek kesejajaran 
+ 
+4. Setelah diketahui lokasi sumber Noise berasal dari Striker assy RR Seat, maka lakukan  
+    prosedur adjustmen / stel posisi Striker assy RR Seat dengan cara hammering / mengetok  
+    Striker assy RR Seat kearah Back Door agar posisi Striker assy RR Seat sejajar dengan Lock assy RR  
+    Seat. Pengetokan disesuaikan hasil pengecekan kesejajaran posisi Striker assy RR Seat. 
+ 
+ 
+Gambar 4a. Titik untuk posisi Hammering Striker assy RR Seat 
+ 
+ 
+Gambar 4b. Adjustment posisi Striker assy RR Seat 
+ 
+5. Kembalikan Seat RR ke posisi semula dan lakukan Test drive melewati jalan yang sama untuk  
+    mengetahui hasil penanganan. Apakah muncul Noise ? 
+    Ya  
+: Lakukan langkah 6  
+    Tidak 
+: Selesai 
+ 
+ 
+ 
+4 dari 
+ dari 
+ dari 
+ dari 4 
+6. Lakukan penggantian Lock assy RR Seat dan Striker assy RR Seat menggunakan part countermeasure. 
+ 
+7. Lakukan Test drive melewati jalan yang sama untuk mengetahui hasil penggantian part countermeasure.  
+    Apakah muncul Noise ? 
+    Ya  
+: Cari Lokasi sumber Noise dan lakukan penanganan. 
+    Tidak 
+: Selesai 
+ 
+ 
+Informasi Part Countermeasure
+Informasi Part Countermeasure
+Informasi Part Countermeasure
+Informasi Part Countermeasure        :  
+ 
+PART NO
+PART NO
+PART NO
+PART NO 
+PART NAME
+PART NAME
+PART NAME
+PART NAME 
+ILUSTRASI
+ILUSTRASI
+ILUSTRASI
+ILUSTRASI 
+88341/91 1KA1A
+LOCK ASSY-RR SEAT, RH / LH 
+ 
+88642/92 1KA0A
+STRIKER ASSY– RR SEAT RH / LH 
+ 
+ 
+

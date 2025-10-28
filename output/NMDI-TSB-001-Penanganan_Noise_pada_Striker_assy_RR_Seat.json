@@ -1,0 +1,35 @@
+{
+  "document_id": "NMDI-TSB-001",
+  "file_name": "NMDI-TSB-001-Penanganan_Noise_pada_Striker_assy_RR_Seat.pdf",
+  "title": "Penanganan Noise pada Striker assy RR Seat",
+  "date": "2012-04-11",
+  "document_type": "Technical Service Bulletin",
+  "summary": "Penanganan Noise pada Striker assy RR Seat",
+  "Extra_Information": {
+    "Model": " JUKE",
+    "Engine": " HR",
+    "Reference": " Field Quality Improvement Section"
+  },
+  "chunks": [
+    {
+      "chunk_id": "TSB-001-0",
+      "content": "2 dari dari dari dari 4 Tujuan Tujuan Tujuan Tujuan : TSB ini berisi penanganan di Bengkel untuk masalah Noise pada Striker assy RR Seat. Gejala / Keluhan Gejala / Keluhan Gejala / Keluhan Gejala / Keluhan : Ditemukannya suara tidak normal / Noise yang muncul di area Striker assy RR Seat akibat pergesekan antara material logam Striker assy RR Seat dan Lock assy RR Seat. Penyebab Penyebab Penyebab Penyebab : Terjadinya gesekan/touching antara Striker assy RR Seat dan Lock assy RR Seat sehingga menimbulkan Noise. Gambar 1. Munculnya Masalah Penanganan Penanganan Penanganan Penanganan : Untuk penanganan masalah ini sesuai"
+    },
+    {
+      "chunk_id": "TSB-001-100",
+      "content": "dengan langkah-langkah sebagai berikut : 1. Lakukan Test drive bersama dengan Customer. Identifikasi kondisi jalan yang dapat memunculkan problem Noise. Apakah muncul Noise ? Ya : Lanjutkan langkah 2. Tidak : Selesai 2. Identifikasi lokasi sumber Noise dengan melipat sandaran kursi belakang ( RR Seat ) ke lantai dan Kembali lakukan Test drive melewati jalan yang sama. Apakah muncul Noise ? Ya : Cari Lokasi sumber Noise dan lakukan penanganan. Tidak : Lanjutkan langkah 3. Gambar 2. Melipat sandaran RR Seat 3. Cek kesejajaran posisi Striker assy RR Seat dan Lock assy RR Seat dengan cara menggerakkan / melipat sandaran"
+    },
+    {
+      "chunk_id": "TSB-001-200",
+      "content": "kursi belakang (Seat RR) dengan pelan dan berulang. 3 dari dari dari dari 4 Gambar 3.menggerakkan RR Seat dengan pelan dan berulang untuk cek kesejajaran 4. Setelah diketahui lokasi sumber Noise berasal dari Striker assy RR Seat, maka lakukan prosedur adjustmen / stel posisi Striker assy RR Seat dengan cara hammering / mengetok Striker assy RR Seat kearah Back Door agar posisi Striker assy RR Seat sejajar dengan Lock assy RR Seat. Pengetokan disesuaikan hasil pengecekan kesejajaran posisi Striker assy RR Seat. Gambar 4a. Titik untuk posisi Hammering Striker assy RR Seat Gambar 4b. Adjustment posisi Striker assy RR Seat"
+    },
+    {
+      "chunk_id": "TSB-001-300",
+      "content": "5. Kembalikan Seat RR ke posisi semula dan lakukan Test drive melewati jalan yang sama untuk mengetahui hasil penanganan. Apakah muncul Noise ? Ya : Lakukan langkah 6 Tidak : Selesai 4 dari dari dari dari 4 6. Lakukan penggantian Lock assy RR Seat dan Striker assy RR Seat menggunakan part countermeasure. 7. Lakukan Test drive melewati jalan yang sama untuk mengetahui hasil penggantian part countermeasure. Apakah muncul Noise ? Ya : Cari Lokasi sumber Noise dan lakukan penanganan. Tidak : Selesai Informasi Part Countermeasure Informasi Part Countermeasure Informasi Part Countermeasure Informasi Part Countermeasure : PART NO PART NO PART"
+    },
+    {
+      "chunk_id": "TSB-001-400",
+      "content": "NO PART NO PART NAME PART NAME PART NAME PART NAME ILUSTRASI ILUSTRASI ILUSTRASI ILUSTRASI 88341/91 1KA1A LOCK ASSY-RR SEAT, RH / LH 88642/92 1KA0A STRIKER ASSY– RR SEAT RH / LH"
+    }
+  ]
+}
